@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tomato · AI Gateway</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg viewBox="0 0 44 44" width="38" height="38" aria-hidden="true">
+          <path
+            fill="#f44b35"
+            d="M21 11C3 3 -4 27 11 38C17 43 29 42 35 36C47 24 40 4 21 11Z"
+          />
+          <path
+            fill="#20372d"
+            d="M21 12L12 6L21 8L25 1L25 9L36 8L27 13L30 20L22 15L14 19L17 13L9 12Z"
+          />
+          <path
+            stroke="#ffafa4"
+            stroke-width="3"
+            stroke-linecap="round"
+            fill="none"
+            d="M9 20Q6 25 10 30"
+          /></svg
+        >Tomato
+      </div>
+      <div class="eyebrow">Workspace</div>
+      <nav id="nav"></nav>
+      <div class="foot">
+        <div id="mode">Connecting…</div>
+        <button id="unlock">Admin access</button>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span
+          >AI platform <span class="muted"> / </span>
+          <b id="crumb">Overview</b></span
+        >
+        <div>
+          <span id="status">Connecting</span>
+          <button id="refresh" aria-label="Refresh data">↻</button>
+        </div>
+      </header>
+      <div id="page"></div>
+    </main>
+    <dialog id="drawer">
+      <button class="close" aria-label="Close">×</button>
+      <div id="inside"></div>
+    </dialog>
+    <div role="status" id="toast"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "concurrency": 50,
+  "streams": 250,
+  "fixture_delay_ms": 150,
+  "total_p95_ms": 192.25,
+  "overhead_p50_ms": 16.42,
+  "overhead_p95_ms": 42.25
+}

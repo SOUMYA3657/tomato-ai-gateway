@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: tomato-gateway
+    runtime: docker
+    plan: standard
+    numInstances: 1
+    healthCheckPath: /healthz
+    autoDeployTrigger: "off"
+    disk:
+      name: tomato-data
+      mountPath: /app/storage
+      sizeGB: 1
+    envVars:
+      - key: MODE
+        value: live
+      - key: ENABLE_EVAL_HOOKS
+        value: "true"
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /app/storage
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GLOBAL_BUDGET_INR
+        value: "200"
+      - key: USD_INR
+        value: "85"

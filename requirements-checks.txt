@@ -1,0 +1,4 @@
+-r requirements.txt
+openai==3.74.1
+mcp==2.4.0
+playwright==1.66.1

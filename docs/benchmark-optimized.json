@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-22",
+  "fixture": "Loopback HTTP, 25 streams per provider",
+  "concurrency": 50,
+  "warmup": 50,
+  "streams_per_trial": 250,
+  "fixture_delay_ms": 150,
+  "target_overhead_p95_ms": 50,
+  "percentile": "Nearest rank, observation 238 of 250",
+  "trials": [
+    {
+      "os": "Windows",
+      "python": "3.12.10",
+      "trial": 1,
+      "errors": 0,
+      "total_p95_ms": 198.49,
+      "overhead_p50_ms": 38.45,
+      "overhead_p95_ms": 48.49
+    },
+    {
+      "os": "Windows",
+      "python": "3.12.10",
+      "trial": 2,
+      "errors": 0,
+      "total_p95_ms": 200.97,
+      "overhead_p50_ms": 38.26,
+      "overhead_p95_ms": 50.97
+    },
+    {
+      "os": "Windows",
+      "python": "3.12.10",
+      "trial": 3,
+      "errors": 0,
+      "total_p95_ms": 196.88,
+      "overhead_p50_ms": 31.38,
+      "overhead_p95_ms": 46.88
+    },
+    {
+      "os": "Docker Linux",
+      "python": "3.12.16",
+      "trial": 1,
+      "errors": 0,
+      "total_p95_ms": 197.59,
+      "overhead_p50_ms": 28.96,
+      "overhead_p95_ms": 47.59
+    },
+    {
+      "os": "Docker Linux",
+      "python": "3.12.16",
+      "trial": 2,
+      "errors": 0,
+      "total_p95_ms": 196.51,
+      "overhead_p50_ms": 30.55,
+      "overhead_p95_ms": 46.51
+    },
+    {
+      "os": "Docker Linux",
+      "python": "3.12.16",
+      "trial": 3,
+      "errors": 0,
+      "total_p95_ms": 179.37,
+      "overhead_p50_ms": 23.93,
+      "overhead_p95_ms": 29.37
+    }
+  ]
+}

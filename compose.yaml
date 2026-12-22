@@ -1,0 +1,15 @@
+services:
+  tomato:
+    build: .
+    env_file: ${TOMATO_ENV_FILE:-.env}
+    environment:
+      HOST: 0.0.0.0
+      PORT: "8000"
+      DATA_DIR: /app/storage
+    ports:
+      - "127.0.0.1:${TOMATO_PORT:-8000}:8000"
+    volumes:
+      - tomato-data:/app/storage
+    restart: unless-stopped
+volumes:
+  tomato-data:

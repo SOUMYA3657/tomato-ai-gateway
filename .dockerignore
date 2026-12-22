@@ -1,0 +1,12 @@
+**
+!app/
+!app/*.py
+!web/
+!web/*
+!scripts/
+!scripts/download.py
+!scripts/check_disk.py
+!scripts/container.py
+!requirements.txt
+!run.py
+**/__pycache__
